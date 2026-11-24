@@ -6,7 +6,7 @@ function homePage() {
   const pageDiv = document.createElement("div");
   pageDiv.classList.add("home-page");
   const heading = document.createElement("h1");
-  heading.textContent = "Welcome to My Restaurant";
+  heading.textContent = "Welcome to our Restaurant";
 
   const paragraph = document.createElement("p");
   paragraph.textContent =
@@ -30,7 +30,7 @@ function homePage() {
   const locationDiv = document.createElement("div");
   locationDiv.classList.add("location");
   const locationP = document.createElement("p");
-  locationP.textContent = "555 foodie Street, foodie City, FoodieLand";
+  locationP.textContent = "555 foodie Street, food City, FoodLand";
   locationDiv.appendChild(locationP);
   pageDiv.appendChild(locationDiv);
 }

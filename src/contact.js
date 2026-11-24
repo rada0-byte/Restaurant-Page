@@ -1,20 +1,33 @@
 function contactPage() {
   const content = document.querySelector("#content");
 
+  const pageDiv = document.createElement("div");
+  pageDiv.classList.add("home-page");
+
+  const contactDiv = document.createElement("div");
+  pageDiv.classList.add("contact-page");
+
   const heading = document.createElement("h1");
   heading.textContent = "contact us";
-  content.appendChild(heading);
+  pageDiv.appendChild(heading);
+
+  const paragraph = document.createElement("p");
+  paragraph.textContent = " Here is our contact details";
+  pageDiv.appendChild(paragraph);
 
   const phoneNum = document.createElement("p");
   phoneNum.textContent = "020 1234 5678";
-  content.appendChild(phoneNum);
+  contactDiv.appendChild(phoneNum);
 
   const email = document.createElement("p");
   email.textContent = "hello@myrestaurant.com";
-  content.appendChild(email);
+  contactDiv.appendChild(email);
 
   const address = document.createElement("p");
   address.textContent = "25 Food Street, London";
-  content.appendChild(address);
+  contactDiv.appendChild(address);
+
+  pageDiv.appendChild(contactDiv);
+  content.appendChild(pageDiv);
 }
 export default contactPage;

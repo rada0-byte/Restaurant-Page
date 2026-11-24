@@ -9,10 +9,6 @@ function menu() {
   const menuDiv = document.createElement("div");
   menuDiv.classList.add("menu-div");
 
-  const paragraph = document.createElement("p");
-  paragraph.textContent = " Explore our delicious dishes";
-  menuDiv.appendChild(paragraph);
-
   const head2 = document.createElement("h2");
   head2.textContent = "Main Courses";
   menuDiv.appendChild(head2);
