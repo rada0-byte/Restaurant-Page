@@ -26,7 +26,7 @@ Custom styling with CSS.
 
 ### Live Demo
 
-Click [Here](https://rada0-byte.github.io/restaurant-page/) To View the live Demo
+Click [Here](https://rada0-byte.github.io/Restaurant-Page/) To View the live Demo
 
 # Getting Started
 
