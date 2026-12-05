@@ -24,6 +24,10 @@ Navigation between pages without reloading the website.
 
 Custom styling with CSS.
 
+### Live Demo
+
+Click [Here](https://rada0-byte.github.io/restaurant-page/) To View the live Demo
+
 # Getting Started
 
 #### Clone the repository:
